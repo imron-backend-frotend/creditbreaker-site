@@ -258,6 +258,8 @@
           navigator.clipboard.writeText(email).then(function () {
             copyBtn.textContent = "Copied!";
             setTimeout(function () { copyBtn.textContent = "Copy email"; }, 2200);
+          }).catch(function () {
+            copyBtn.textContent = email;
           });
         } else {
           copyBtn.textContent = email;
