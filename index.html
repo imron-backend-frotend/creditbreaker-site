@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CreditBreaker — Agentforce Flex Credit Spend Guard for Salesforce Agencies</title>
+  <meta name="description" content="Catch expensive Prompt Builder tiers, idle test sandboxes, and runaway Agentforce actions across client orgs. Free 7-day sandbox audit for early partner agencies." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap head-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          </svg>
+        </span>
+        <span>CreditBreaker</span>
+      </a>
+      <nav class="head-nav" aria-label="Primary">
+        <a href="#compare">Why us</a>
+        <a href="#pilot">How it works</a>
+        <a class="btn btn-primary btn-sm" href="#request">Free 7-day audit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="kicker">For Salesforce Agencies &amp; Admins</p>
+          <h1>Catch runaway Agentforce spend before the invoice hits.</h1>
+          <p class="hero-lead">
+            CreditBreaker monitors Flex Credits across multiple client orgs, flags expensive Prompt Builder tiers and idle test sandboxes, previews safe pauses, and produces clean reports under your agency name.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#request">Request free 7-day audit</a>
+            <a id="watch-demo-btn" class="btn btn-quiet" href="#demo-video">Watch 36s demo</a>
+          </div>
+          <p class="hero-meta">
+            <span>Zero AppExchange install</span>
+            <span>No customer personal data</span>
+            <span>Self-hosted &amp; read-only first</span>
+          </p>
+        </div>
+
+        <figure class="video-shell" id="demo-video">
+          <div class="video-chrome">
+            <span class="chrome-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span>CreditBreaker Walkthrough</span>
+            <span>0:36</span>
+          </div>
+          <video id="hero-video" controls preload="metadata" playsinline poster="./poster.jpg" src="./demo.mp4">
+            Your browser does not support embedded video. <a href="./demo.mp4">Download the 36-second demo (MP4)</a>.
+          </video>
+          <figcaption class="video-caption">
+            <span>Sample walkthrough using synthetic Flex Credit figures</span>
+            <a href="./demo.mp4" download>Download MP4</a>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="facts-band" aria-label="Salesforce Flex Credit pricing rules">
+      <div class="wrap facts-grid">
+        <div class="fact">
+          <strong>$500 / 100k</strong>
+          <span>Flex Credit list price ($0.005 each)</span>
+        </div>
+        <div class="fact">
+          <strong>20 cr / action</strong>
+          <span>Flat Production Agentforce billing</span>
+        </div>
+        <div class="fact">
+          <strong>16 cr / action</strong>
+          <span>Sandboxes still burn paid credits</span>
+        </div>
+        <div class="fact">
+          <strong>4&times; pricier</strong>
+          <span>Advanced Prompt tier vs Standard</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-alt" id="compare">
+      <div class="wrap">
+        <div class="section-intro">
+          <h2>Native alerts warn you once. CreditBreaker shows what to fix.</h2>
+          <p>Digital Wallet alerts live separately inside each client org and only notify. Here is what changes when you manage multiple clients.</p>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>What your team needs</th>
+                <th>Native Digital Wallet alerts</th>
+                <th class="col-cb">CreditBreaker</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Multi-org visibility</strong></td>
+                <td class="tag-no">Configured separately inside every client org</td>
+                <td class="col-cb"><span class="tag-yes">&#10003;</span>One dashboard across Production and Sandbox orgs</td>
+              </tr>
+              <tr>
+                <td><strong>Spotting real waste</strong></td>
+                <td class="tag-no">Threshold ping only &mdash; no prompt or sandbox breakdown</td>
+                <td class="col-cb"><span class="tag-yes">&#10003;</span>Flags Advanced prompt tiers, hourly spikes, and idle QA spend</td>
+              </tr>
+              <tr>
+                <td><strong>Stopping runaway agents</strong></td>
+                <td class="tag-no">Manual hunting in Setup for the active version ID</td>
+                <td class="col-cb"><span class="tag-yes">&#10003;</span>Auto-discovers active agents with safe preview before pausing</td>
+              </tr>
+              <tr>
+                <td><strong>Client reporting</strong></td>
+                <td class="tag-no">Screenshots and spreadsheets before every QBR</td>
+                <td class="col-cb"><span class="tag-yes">&#10003;</span>One-click white-label HTML / summary report under your brand</td>
+              </tr>
+              <tr>
+                <td><strong>Privacy &amp; access</strong></td>
+                <td class="tag-no">Inside Salesforce only</td>
+                <td class="col-cb"><span class="tag-yes">&#10003;</span>Zero customer personal data; invite-only account lock</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="pilot">
+      <div class="wrap pilot-layout">
+        <div>
+          <div class="section-intro">
+            <h2>Start with one sandbox. Zero risk.</h2>
+            <p>We are onboarding 3 early partner agencies to run real audits and shape the roadmap together.</p>
+          </div>
+
+          <ol class="steps">
+            <li>
+              <span class="step-num">01</span>
+              <div>
+                <h3>Connect one read-only org</h3>
+                <p>No AppExchange security review and no customer records. Just hourly consumption and usage metadata.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-num">02</span>
+              <div>
+                <h3>Run a 7-day check</h3>
+                <p>We flag unusual spikes, Advanced prompt templates, and paid sandbox burn with plain-English fix steps.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-num">03</span>
+              <div>
+                <h3>Hand your client the report</h3>
+                <p>Export a clean report under your agency name. Only pay if it clearly earns its keep on your retainers.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <aside class="offer-box" aria-label="Early partner offer">
+          <div class="offer-tag">Early Partner Pilot (3 spots)</div>
+          <div class="offer-price">Free &rarr; <span class="nowrap">$300–500/mo</span></div>
+          <p class="offer-note">7-day audit on 1 sandbox is completely free. Locked early-partner pricing only if you continue.</p>
+          <ul class="offer-list">
+            <li>White-label HTML &amp; summary exports</li>
+            <li>Plain-English explanations for non-technical clients</li>
+            <li>Safe preview before pausing any agent</li>
+            <li>Direct founder support while we roll out</li>
+          </ul>
+          <a class="btn btn-primary" style="width:100%" href="#request">Claim a pilot spot</a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="band band-alt" id="request">
+      <div class="wrap request-grid">
+        <div>
+          <div class="section-intro" style="margin-bottom:0">
+            <h2>Ask for a free 7-day sandbox audit</h2>
+            <p>Send your agency name and how many client orgs are on Flex Credits. Ihlas replies personally within one business day.</p>
+          </div>
+          <p class="direct-email">
+            Prefer direct email? <strong id="email-addr">ihlos9570@gmail.com</strong>
+            &nbsp;&middot;&nbsp;
+            <button id="copy-email-btn" class="btn btn-quiet btn-sm" type="button">Copy email</button>
+          </p>
+        </div>
+
+        <form id="audit-form" class="request-form">
+          <div class="field-row">
+            <label>
+              Your name
+              <input id="req-name" type="text" required placeholder="Alex Rivera" />
+            </label>
+            <label>
+              Agency name
+              <input id="req-company" type="text" required placeholder="CloudMasonry" />
+            </label>
+          </div>
+          <div class="field-row">
+            <label>
+              Work email
+              <input id="req-email" type="email" required placeholder="alex@agency.com" />
+            </label>
+            <label>
+              Client orgs on Flex Credits
+              <select id="req-orgs">
+                <option value="1-2">1–2 orgs</option>
+                <option value="3-5">3–5 orgs</option>
+                <option value="6-15">6–15 orgs</option>
+                <option value="15+">15+ orgs</option>
+              </select>
+            </label>
+          </div>
+          <label>
+            What are you hoping to catch? (optional)
+            <textarea id="req-note" rows="3" placeholder="Sandbox burn, QBR reports, spike alerts..."></textarea>
+          </label>
+          <div class="form-foot">
+            <button class="btn btn-primary" type="submit">Open pre-filled email</button>
+            <p id="form-status" class="form-status" role="status" aria-live="polite" hidden></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap foot-inner">
+      <span><strong>CreditBreaker</strong> &mdash; Independent AI spend guard for Salesforce Flex Credits</span>
+      <span>Built by Ihlas &middot; Zero customer personal data &middot; Early-access MVP</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var email = "ihlos9570@gmail.com";
+      var copyBtn = document.getElementById("copy-email-btn");
+      var status = document.getElementById("form-status");
+      var watchBtn = document.getElementById("watch-demo-btn");
+      var video = document.getElementById("hero-video");
+      if (watchBtn && video) {
+        watchBtn.addEventListener("click", function () {
+          setTimeout(function () { video.play().catch(function () {}); }, 250);
+        });
+      }
+
+      copyBtn.addEventListener("click", function () {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(email).then(function () {
+            copyBtn.textContent = "Copied!";
+            setTimeout(function () { copyBtn.textContent = "Copy email"; }, 2200);
+          });
+        } else {
+          copyBtn.textContent = email;
+        }
+      });
+
+      document.getElementById("audit-form").addEventListener("submit", function (e) {
+        e.preventDefault();
+        var name = document.getElementById("req-name").value.trim();
+        var company = document.getElementById("req-company").value.trim();
+        var workEmail = document.getElementById("req-email").value.trim();
+        var orgs = document.getElementById("req-orgs").value;
+        var note = document.getElementById("req-note").value.trim();
+        var subject = "Free 7-day CreditBreaker sandbox audit - " + company;
+        var body = [
+          "Hi Ihlas,",
+          "",
+          "I'd like to try the free 7-day CreditBreaker sandbox audit.",
+          "",
+          "Name: " + name,
+          "Agency: " + company,
+          "Email: " + workEmail,
+          "Client orgs on Flex Credits: " + orgs,
+          note ? "Notes: " + note : ""
+        ].filter(Boolean).join("\n");
+        window.location.href = "mailto:" + email + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+        status.textContent = "Email draft opened — or write directly to " + email;
+        status.hidden = false;
+      });
+    })();
+  </script>
+</body>
+</html>
